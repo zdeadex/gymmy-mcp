@@ -167,6 +167,7 @@ Any client supporting remote Streamable HTTP servers with OAuth works with `http
 - [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json): Claude Code plugin manifest (`gymmy`), declaring the MCP server inline (`type: http`) so no root `.mcp.json` is needed; the skill is picked up from `skills/`
 - [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json): Claude Code marketplace `gymmy` listing that one plugin (`source: ./`)
 - [`claude-connector/SUBMISSION.md`](claude-connector/SUBMISSION.md): listing copy and reviewer notes for Anthropic's Claude connectors directory
+- [`directory-submissions/`](directory-submissions/README.md): where Gymmy is listed or not yet (Grok Bot, Perplexity, Gemini, Glama, Smithery, mcp.so, awesome-remote-mcp-servers), with the copy-paste answers for each form
 - [`server.json`](server.json): [MCP Registry](https://registry.modelcontextprotocol.io) entry (`com.hellogymmy/gymmy`), unchanged
 - [`chatgpt-plugin/README.md`](chatgpt-plugin/README.md): pointer to the root package (no second manifest)
 

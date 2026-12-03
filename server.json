@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.hellogymmy/gymmy",
   "title": "Gymmy",
-  "description": "Find gyms and studios, see classes and prices, and book with Gymmy.",
-  "version": "1.0.0",
+  "description": "Find gyms and fitness classes in France and Europe: schedules, prices, trial links, class booking.",
+  "version": "1.1.0",
   "websiteUrl": "https://hellogymmy.com",
   "icons": [
     {
@@ -25,6 +25,10 @@
     {
       "type": "streamable-http",
       "url": "https://hellogymmy.com/api/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://hellogymmy.com/api/mcp/member"
     }
   ],
   "repository": {
