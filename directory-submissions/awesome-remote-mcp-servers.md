@@ -36,5 +36,5 @@ Then open the pull request on github.com. Description:
 Adds Gymmy, a hosted MCP server to find gyms and fitness classes in France and Europe (schedules, prices, trial links) and, signed in, book or cancel classes.
 Endpoint: https://hellogymmy.com/api/mcp (Streamable HTTP; OAuth 2.1 + PKCE for member tools).
 Glama connector: https://glama.ai/mcp/connectors/com.hellogymmy/gymmy
-Backlink to the Glama connector on our site: <URL of the hellogymmy.com page with the link>
+Backlink to the Glama connector on our site: https://hellogymmy.com/en (footer, « Gymmy in AI assistants »)
 ```
