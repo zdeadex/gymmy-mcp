@@ -19,7 +19,7 @@ sent automatically.
 | 7 | **Smithery** | ❌ | `smithery mcp publish` or dashboard | [`smithery.md`](smithery.md) |
 | 8 | **mcp.so** | ❌ | mcp.so/submit | [`mcp-so.md`](mcp-so.md) |
 | 9 | **awesome-remote-mcp-servers** | ❌ (needs 6 first) | pull request | [`awesome-remote-mcp-servers.md`](awesome-remote-mcp-servers.md) |
-| — | Official MCP Registry (feeds VS Code, GitHub, PulseMCP) | ✅ `com.hellogymmy/gymmy` | `mcp-publisher` | `server.json` |
+| — | Official MCP Registry (feeds VS Code, GitHub, PulseMCP) | ✅ `com.hellogymmy/gymmy` 1.0.0 · 🟡 1.1.0 ready (better description, both endpoints) | `mcp-publisher` | [`mcp-registry.md`](mcp-registry.md) |
 | — | mcprush, Cursor, VS Code, Claude Code plugin, Codex, Le Chat | ✅ | — | README |
 
 Not worth it for Gymmy now: Canva, Vercel (no use for a gym search). Later, for agents that act for a member
