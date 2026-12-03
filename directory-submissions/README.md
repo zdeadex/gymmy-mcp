@@ -15,10 +15,10 @@ sent automatically.
 | 3 | **Grok Bot marketplace** | ❌ | form x.ai/bot/marketplace/submit-a-plugin | [`grok-bot.md`](grok-bot.md) |
 | 4 | **Perplexity connectors** | ❌ (site says « soon ») | proposal form / partnerships e-mail | [`perplexity.md`](perplexity.md) |
 | 5 | **Gemini connected apps** | ❌ | Google Connected Console (US beta, review) | [`gemini.md`](gemini.md) |
-| 6 | **Glama connectors** | 🟡 imported from the registry, to claim | glama.ai/mcp/connectors | [`glama.md`](glama.md) |
+| 6 | **Glama connectors** | ✅ claimed (3 December 2026) | glama.ai/mcp/connectors | [`glama.md`](glama.md) |
 | 7 | **Smithery** | ❌ | `smithery mcp publish` or dashboard | [`smithery.md`](smithery.md) |
 | 8 | **mcp.so** | ❌ | mcp.so/submit | [`mcp-so.md`](mcp-so.md) |
-| 9 | **awesome-remote-mcp-servers** | ❌ (needs 6 first) | pull request | [`awesome-remote-mcp-servers.md`](awesome-remote-mcp-servers.md) |
+| 9 | **awesome-remote-mcp-servers** | ❌ ready to open (6 done, backlink in the site footer) | pull request | [`awesome-remote-mcp-servers.md`](awesome-remote-mcp-servers.md) |
 | — | Official MCP Registry (feeds VS Code, GitHub, PulseMCP) | ✅ `com.hellogymmy/gymmy` 1.1.0 (published 3 December 2026) | `mcp-publisher` | [`mcp-registry.md`](mcp-registry.md) |
 | — | mcprush, Cursor, VS Code, Claude Code plugin, Codex, Le Chat | ✅ | — | README |
 

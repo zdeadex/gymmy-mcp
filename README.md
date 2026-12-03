@@ -3,6 +3,7 @@
 # Gymmy MCP server
 
 [![Gymmy MCP on mcprush](https://mcprush.com/badge/gymmy-mcp/score.svg)](https://mcprush.com/hellogymmy/gymmy-mcp)
+[![Gymmy MCP connector](https://glama.ai/mcp/connectors/com.hellogymmy/gymmy/badges/score.svg)](https://glama.ai/mcp/connectors/com.hellogymmy/gymmy)
 
 Official [Model Context Protocol](https://modelcontextprotocol.io) server for [Gymmy](https://hellogymmy.com): find gyms and studios, check schedules and prices, drop in on a class, join a gym, book with your membership, and start a free trial from any AI assistant.
 
