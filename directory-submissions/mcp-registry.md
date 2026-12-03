@@ -1,11 +1,11 @@
 # Official MCP Registry (registry.modelcontextprotocol.io)
 
-Gymmy is listed: **`com.hellogymmy/gymmy`**, active since 20 October 2026 (version 1.0.0). The registry feeds VS Code,
+Gymmy is listed: **`com.hellogymmy/gymmy`**, active since 20 October 2026; version 1.1.0 published on 3 December 2026. The registry feeds VS Code,
 GitHub and aggregators such as PulseMCP, so its description is what they search.
 
 Check: `curl "https://registry.modelcontextprotocol.io/v0/servers?search=gymmy"`
 
-## Version 1.1.0 (to publish)
+## Version 1.1.0 (published)
 
 [`../server.json`](../server.json) now has:
 - a description with the words people search (98 characters, the limit is 100):
@@ -18,10 +18,10 @@ It validates against `https://static.modelcontextprotocol.io/schemas/2025-12-11/
 
 The registry proves the `com.hellogymmy` namespace with an Ed25519 key whose public half is served at
 `https://hellogymmy.com/.well-known/mcp-registry-auth` (Railway `MCP_REGISTRY_PUBLIC_KEY`). With the private key
-`key.pem` kept outside the repo:
+`key.pem` kept outside the repo (backed up in the password manager; it was replaced on 3 December 2026). The command below gives the 64 hex characters on macOS and Linux:
 
 ```bash
-PRIV=$(openssl pkey -in key.pem -noout -text | grep -A3 "priv:" | tail -n +2 | tr -d ' :\n')
+PRIV=$(openssl pkey -in key.pem -outform DER | tail -c 32 | xxd -p -c 64)
 ```
 
 ```bash
